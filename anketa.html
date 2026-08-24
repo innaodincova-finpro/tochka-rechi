@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Анкета репетитора английского: что нужно от кабинета репетитора">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2E5D4E">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%232E5D4E%22/><text y=%22.9em%22 x=%2250%22 text-anchor=%22middle%22 font-size=%2270%22 fill=%22%23E3EDE6%22>&#8221;</text></svg>">
+<title>Анкета репетитора английского</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Onest:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+</head>
+<body>
+
+<style>
+:root{
+  --ground:#F4F6F2;
+  --surface:#FFFFFF;
+  --surface-2:#EFF2EC;
+  --ink:#1C2723;
+  --ink-2:#4B5A53;
+  --ink-3:#7A8A82;
+  --line:#DCE2DA;
+  --line-2:#C7D0C5;
+  --accent:#2E5D4E;
+  --accent-2:#3D7A66;
+  --accent-soft:#E3EDE6;
+  --on-accent:#FFFFFF;
+  --brass:#9B7328;
+  --brass-soft:#F3EBD8;
+  --pen:#B24230;
+  --pen-soft:#F7E5E1;
+  --shadow:0 1px 2px rgba(28,39,35,.05), 0 8px 24px -16px rgba(28,39,35,.28);
+  --radius:10px;
+  --maxw:760px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#111614;
+    --surface:#181F1C;
+    --surface-2:#1F2825;
+    --ink:#E7EDE9;
+    --ink-2:#A9B7B0;
+    --ink-3:#7F8E87;
+    --line:#2A3430;
+    --line-2:#3A4641;
+    --accent:#7DBEA5;
+    --accent-2:#96CFB8;
+    --accent-soft:#1D2A25;
+    --on-accent:#0F1512;
+    --brass:#D2A94F;
+    --brass-soft:#2A2416;
+    --pen:#E28C77;
+    --pen-soft:#2E1E1A;
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 30px -18px rgba(0,0,0,.8);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#111614;
+  --surface:#181F1C;
+  --surface-2:#1F2825;
+  --ink:#E7EDE9;
+  --ink-2:#A9B7B0;
+  --ink-3:#7F8E87;
+  --line:#2A3430;
+  --line-2:#3A4641;
+  --accent:#7DBEA5;
+  --accent-2:#96CFB8;
+  --accent-soft:#1D2A25;
+  --on-accent:#0F1512;
+  --brass:#D2A94F;
+  --brass-soft:#2A2416;
+  --pen:#E28C77;
+  --pen-soft:#2E1E1A;
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 30px -18px rgba(0,0,0,.8);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--ground);
+  color:var(--ink);
+  font-family:"Onest","Segoe UI",system-ui,-apple-system,sans-serif;
+  font-size:16px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:"Literata",Georgia,"Times New Roman",serif;font-weight:600;text-wrap:balance;margin:0}
+p{margin:0}
+button,input,textarea{font:inherit;color:inherit}
+
+/* ---------- top bar ---------- */
+.bar{
+  position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb, var(--ground) 88%, transparent);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar-in{
+  max-width:var(--maxw);margin:0 auto;padding:10px 20px;
+  display:flex;align-items:center;gap:14px;
+}
+.bar-name{
+  font-family:"Literata",Georgia,serif;font-size:15px;font-weight:600;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.bar-prog{flex:1;display:flex;align-items:center;gap:10px;min-width:0}
+.track{flex:1;height:5px;border-radius:99px;background:var(--line);overflow:hidden;min-width:60px}
+.fill{height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .35s cubic-bezier(.4,0,.2,1)}
+.pct{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* ---------- layout ---------- */
+main{max-width:var(--maxw);margin:0 auto;padding:0 20px 120px}
+
+.hero{padding:56px 0 40px}
+.eyebrow{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;
+}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.12;letter-spacing:-.015em;margin-bottom:18px}
+.lead{font-size:17px;color:var(--ink-2);max-width:58ch}
+.lead + .lead{margin-top:12px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.meta span{
+  font-size:13px;padding:5px 11px;border-radius:99px;
+  background:var(--surface);border:1px solid var(--line);color:var(--ink-2);
+}
+
+/* ---------- sections ---------- */
+.sec{
+  position:relative;
+  border-top:1px solid var(--line);
+  padding:38px 0 4px;
+}
+.sec-head{display:flex;gap:14px;align-items:baseline;margin-bottom:6px}
+.sec-num{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;
+  color:var(--ink-3);padding-top:5px;flex:none;font-variant-numeric:tabular-nums;
+}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.01em}
+.sec-intro{color:var(--ink-2);font-size:15px;margin:10px 0 0 34px;max-width:60ch}
+@media(max-width:620px){.sec-intro{margin-left:0}}
+
+.q{margin-top:26px}
+.q-t{font-weight:500;font-size:16.5px;margin-bottom:4px;text-wrap:balance}
+.q-h{font-size:13.5px;color:var(--ink-3);margin-bottom:12px;max-width:62ch}
+.q-h em{font-style:normal;color:var(--brass)}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:0;height:0}
+.chip span{
+  display:block;cursor:pointer;user-select:none;
+  padding:8px 14px;border-radius:99px;font-size:14.5px;
+  background:var(--surface);border:1px solid var(--line-2);color:var(--ink-2);
+  transition:background .15s,border-color .15s,color .15s;
+}
+.chip span:hover{border-color:var(--accent);color:var(--ink)}
+.chip input:checked + span{
+  background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:500;
+}
+.chip input:focus-visible + span{outline:2px solid var(--accent-2);outline-offset:2px}
+.chip.dim input:disabled + span{opacity:.4;cursor:not-allowed}
+
+/* feature rows */
+.feat{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden;box-shadow:var(--shadow)}
+.row{display:flex;gap:16px;align-items:center;padding:13px 16px;border-top:1px solid var(--line);flex-wrap:wrap}
+.row:first-child{border-top:none}
+.row-l{flex:1 1 260px;min-width:0}
+.row-n{font-size:15.5px;font-weight:500;display:flex;align-items:center;gap:8px;flex-wrap:wrap;line-height:1.35}
+.row-d{font-size:13px;color:var(--ink-3);margin-top:3px}
+.tag{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;letter-spacing:.06em;
+  text-transform:uppercase;padding:2px 7px;border-radius:5px;white-space:nowrap;
+  background:var(--brass-soft);color:var(--brass);border:1px solid color-mix(in srgb,var(--brass) 30%,transparent);
+}
+.tag.new{background:var(--accent-soft);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+.seg{display:flex;gap:5px;flex:none}
+.seg .chip span{padding:6px 11px;font-size:13.5px;border-radius:7px}
+.seg .chip.v-must input:checked + span{background:var(--accent);border-color:var(--accent)}
+.seg .chip.v-nice input:checked + span{background:var(--brass);border-color:var(--brass)}
+.seg .chip.v-no input:checked + span{background:var(--surface-2);border-color:var(--line-2);color:var(--ink-3);font-weight:400}
+
+/* text inputs */
+textarea,input[type=text]{
+  width:100%;background:var(--surface);border:1px solid var(--line-2);
+  border-radius:var(--radius);padding:11px 13px;font-size:15px;resize:vertical;
+}
+textarea{min-height:88px;line-height:1.5}
+textarea:focus,input[type=text]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+textarea::placeholder,input::placeholder{color:var(--ink-3)}
+.own{margin-top:14px}
+.own .q-t{font-size:15px;color:var(--ink-2);font-weight:500}
+
+/* submit */
+.end{margin-top:44px;border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:26px;box-shadow:var(--shadow)}
+.end h3{font-size:20px;margin-bottom:8px}
+.end p{color:var(--ink-2);font-size:14.5px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+  background:var(--accent);color:var(--on-accent);border:1px solid var(--accent);
+  padding:12px 22px;border-radius:99px;font-size:16px;font-weight:500;
+  transition:filter .15s;
+}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-2)}
+.btn.small{padding:9px 16px;font-size:14.5px}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.note{font-size:13px;color:var(--ink-3);margin-top:14px}
+
+.done{display:none;border:1px solid var(--accent);background:var(--accent-soft);border-radius:14px;padding:26px;margin-top:44px}
+.done.on{display:block}
+.done h3{font-size:20px;margin-bottom:8px;color:var(--ink)}
+.fallback{display:none;margin-top:18px;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--accent) 30%,transparent)}
+.fallback.on{display:block}
+.dump{width:100%;min-height:150px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px}
+
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:var(--ground);padding:11px 20px;border-radius:99px;
+  font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+  box-shadow:var(--shadow);
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.owner{margin-top:56px;border-top:1px dashed var(--line-2);padding-top:22px}
+.owner-body{display:none}
+.owner-body.on{display:block}
+.res{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:16px;margin-top:12px;font-size:14px}
+.res pre{white-space:pre-wrap;word-break:break-word;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;margin:0;color:var(--ink-2)}
+.muted{color:var(--ink-3);font-size:13px}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+@media(max-width:620px){
+  .hero{padding:38px 0 30px}
+  .seg{width:100%}
+  .seg .chip{flex:1}
+  .seg .chip span{text-align:center;padding:9px 4px;font-size:12.5px;white-space:nowrap}
+  .seg{gap:6px}
+  .end{padding:20px}
+}
+</style>
+
+<div class="bar">
+  <div class="bar-in">
+    <div class="bar-name">Анкета репетитора английского</div>
+    <div class="bar-prog">
+      <div class="track"><div class="fill" id="fill"></div></div>
+      <div class="pct" id="pct">0%</div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow">Кабинет репетитора · сбор пожеланий</div>
+    <h1>Помогите собрать кабинет репетитора английского</h1>
+    <p class="lead">Мы делаем рабочий кабинет для репетитора: расписание, ученики, оплаты, учебные материалы, отчёты родителям — всё в одном окне. Часть уже работает, часть ещё в планах.</p>
+    <p class="lead">Эта анкета — не опрос ради статистики. По вашим ответам кабинет настроится под вас: что отметите «не нужно» — не будет мешать, что отметите «очень нужно» — пойдёт в работу первым. Ниже помечено, что уже сделано, а что мы только обсуждаем. Свободное поле есть в каждом разделе.</p>
+    <p class="lead">В конце нажмёте «Скачать анкету» — получится один файл. Его и пришлёте: он загружается в кабинет и становится вашими настройками и списком работ.</p>
+    <div class="meta">
+      <span>7–10 минут</span>
+      <span>На выходе — один файл</span>
+      <span>Черновик сохраняется сам</span>
+    </div>
+  </section>
+
+  <div id="form"></div>
+
+  <div class="end" id="end">
+    <h3>Готово — забирайте анкету файлом</h3>
+    <p>Нажмите кнопку: скачается один файл с вашими ответами. Пришлите его тем же способом, которым получили эту ссылку. Файл открывается в кабинете и превращается в ваши настройки и список работ.</p>
+    <div class="btn-row">
+      <button class="btn" id="download">Скачать анкету</button>
+      <button class="btn ghost small" id="copy">Скопировать текстом</button>
+      <button class="btn ghost small" id="clear">Очистить анкету</button>
+    </div>
+    <p class="note" id="note">Пока вы заполняете, ответы сохраняются в вашем браузере — можно закрыть страницу и вернуться позже.</p>
+  </div>
+
+  <div class="done" id="done">
+    <h3>Файл скачан</h3>
+    <p id="done-text">Ищите его в загрузках браузера. Если что-то захотите поправить — меняйте ответы выше и скачивайте заново, файл перезапишется.</p>
+    <div class="fallback" id="fallback">
+      <p style="font-size:14.5px;color:var(--ink-2)">Если скачать не получилось — вот те же ответы текстом, скопируйте и пришлите как обычное сообщение.</p>
+      <textarea class="dump" id="dump" readonly style="margin-top:14px"></textarea>
+    </div>
+  </div>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ================= данные анкеты ================= */
+const M = "must", N = "nice", X = "no";
+const SCALE = [["must","Очень нужно"],["nice","Полезно"],["no","Не нужно"]];
+
+const SURVEY = [
+{ id:"about", title:"Немного о вас", intro:"Пять быстрых вопросов, чтобы понимать, чьи ответы читаем.", items:[
+  {t:"single", id:"format", q:"Как вы работаете?", opts:["Только онлайн","Только очно","И так, и так"]},
+  {t:"multi", id:"who", q:"Кого учите сейчас?", opts:["Дошкольники","1–4 классы","5–9 классы","10–11 классы","Студенты","Взрослые «для себя»","Взрослые по работе, бизнес-английский"]},
+  {t:"multi", id:"exams", q:"К чему готовите?", opts:["Школьная программа","ВПР","ОГЭ","ЕГЭ","Олимпиады","IELTS / TOEFL","Cambridge (KET, PET, FCE)","Собеседования","Разговорный без экзамена"]},
+  {t:"single", id:"count", q:"Сколько у вас учеников сейчас?", opts:["До 5","6–10","11–20","Больше 20"]},
+  {t:"single", id:"groups", q:"Групповые занятия ведёте?", opts:["Только индивидуально","Есть и группы","В основном группы"]},
+  {t:"multi", id:"tools", q:"Чем ведёте учёт сегодня?", h:"Расписание, оплаты, кто был на занятии.", opts:["Бумажный журнал или тетрадь","Excel или Google Таблицы","Заметки в телефоне","Google или Яндекс Календарь","Переписка в мессенджере","Готовый сервис для репетиторов","Никак не веду"], other:"Если готовый сервис — какой?"},
+]},
+
+{ id:"pain", title:"Куда уходит время", intro:"Главное, ради чего анкета: понять, что отнимает силы помимо самого преподавания.", items:[
+  {t:"single", id:"hours", q:"Сколько часов в неделю уходит на всё, что не урок?", h:"Расписание, переписка, оплаты, подготовка материалов, отчёты.", opts:["Меньше 1 часа","1–3 часа","3–5 часов","5–10 часов","Больше 10 часов"]},
+  {t:"multi", id:"annoy", q:"Что раздражает больше всего?", h:"Выберите до трёх пунктов.", max:3, opts:["Переносы и согласование времени","Напоминания ученикам о занятии","Учёт оплат и долгов","Поиск и подготовка материалов","Проверка домашних заданий","Отчёты родителям","Ведение словаря ученика","Понимание, что ученик усвоил, а что нет","Поиск нужной страницы в учебнике","Составление плана урока"]},
+  {t:"area", id:"pain_free", q:"Опишите своими словами: что съедает больше всего сил?", ph:"Например: каждое воскресенье час свожу, кто сколько занятий отходил и кто сколько должен…"},
+]},
+
+{ id:"sched", title:"Расписание и занятия", intro:"Этот раздел уже работает. Скажите, что из этого пригодится вам, а что лишнее.", items:[
+  {t:"feat", id:"f_sched", q:"Оцените каждый пункт", items:[
+    {id:"day", n:"Линия дня", d:"Занятия сегодняшнего дня одной лентой, видно, что идёт прямо сейчас", have:1},
+    {id:"week", n:"Расписание: день, неделя, месяц", d:"С проверкой пересечений — два занятия на одно время поставить нельзя", have:1},
+    {id:"perm", n:"Постоянное недельное расписание ученику", d:"Отметили дни и время — кабинет расставил занятия на 4, 8 или 12 недель вперёд", have:1},
+    {id:"move", n:"Перенос и отмена отдельного занятия", d:"Не ломая постоянное расписание", have:1},
+    {id:"card", n:"Карточка занятия", d:"Тема, цель, материал, заметка, ссылка на доску — всё на одном экране", have:1},
+    {id:"unmark", n:"Напоминание о неотмеченных занятиях", d:"Прошедшее занятие без отметки подсвечивается: был, пропустил, перенос — в одно нажатие", have:1},
+    {id:"free", n:"Подбор свободного времени", d:"Показывает окна в расписании, когда просят перенести или приходит новый ученик", have:1},
+    {id:"remind", n:"Автонапоминание ученику перед занятием", d:"Сообщение за час или за день, без вашего участия", have:0},
+  ]},
+  {t:"area", id:"sched_own", q:"Чего не хватает в расписании?", ph:"Ваш вариант", own:1},
+]},
+
+{ id:"money", title:"Ученики, посещаемость, оплаты", intro:"Тоже уже сделано — на математической версии кабинета. Проверим, подходит ли это английскому.", items:[
+  {t:"feat", id:"f_money", q:"Оцените каждый пункт", items:[
+    {id:"cards", n:"Карточка ученика и карточка группы", d:"У группы свои расписание, программа и общая линия прогресса", have:1},
+    {id:"mark", n:"Отметка «был, пропустил, перенос» в одно нажатие", d:"В группе — по каждому участнику отдельно", have:1},
+    {id:"skip", n:"Пропуск по умолчанию не оплачивается", d:"Начислить за пропуск можно галочкой — если предупредили поздно", have:1},
+    {id:"plans", n:"Три схемы оплаты", d:"За занятие, помесячно по факту, предоплата пакетом", have:1},
+    {id:"balance", n:"Начислено, оплачено, баланс — считаются сами", d:"Не нужно сводить вручную", have:1},
+    {id:"sheet", n:"Ведомость посещений и оплат", d:"Таблица за месяц, выгрузка в Excel или Word", have:1},
+    {id:"debt", n:"Напоминание об оплате родителю", d:"Кабинет сам пишет, что подошёл срок", have:0},
+    {id:"income", n:"Доход по месяцам", d:"Сколько заработано, сколько занятий проведено, сравнение с прошлым месяцем", have:0},
+  ]},
+  {t:"area", id:"money_own", q:"Чего не хватает в учёте?", ph:"Ваш вариант", own:1},
+]},
+
+{ id:"content", title:"Учебная часть", intro:"Здесь у английского своя специфика, и именно тут нам больше всего нужен ваш взгляд. Сверху — то, что уже сделано и переносится на английский. Ниже — то, чего пока нет.", items:[
+  {t:"feat", id:"f_base", q:"Уже работает — насколько нужно вам", items:[
+    {id:"bank", n:"Банк тем с методикой", d:"Тема, цели, часы, страницы учебника, как объяснять, какие материалы взять", have:1},
+    {id:"route", n:"Учебный маршрут ученика", d:"Своя программа у каждого; темы подставляются в занятия по очереди", have:1},
+    {id:"pdf", n:"Учебник PDF открывается на нужной странице", d:"Прямо в кабинете, из карточки темы. Свои закладки и оглавление", have:1},
+    {id:"mat", n:"Свои материалы под рукой", d:"Загрузили файл один раз — он прикреплён к теме и виден в занятии", have:1},
+  ]},
+  {t:"feat", id:"f_eng", q:"Чего пока нет — стоит ли делать", items:[
+    {id:"cefr", n:"Программа по уровням A1–C1, а не только по классам", d:"Для взрослых и разговорных групп класс не подходит", have:0},
+    {id:"umk", n:"Привязка к УМК", d:"Spotlight, Rainbow, Starlight, Wider World, Solutions, Oxford, Cambridge — темы и страницы уже расставлены", have:0},
+    {id:"vocab", n:"Личный словарь ученика", d:"Слова с урока копятся сами, повторение по интервалам, тренажёр для ученика", have:0},
+    {id:"audio", n:"Аудио к учебнику из карточки занятия", d:"Нужный трек включается в один клик, без поиска по папкам", have:0},
+    {id:"speak", n:"Материал для speaking по уровню", d:"Вопросы, темы, диалоги, картинки для описания", have:0},
+    {id:"write", n:"Проверка письма и эссе", d:"Разметка ошибок по критериям ОГЭ и ЕГЭ, подсчёт баллов", have:0},
+    {id:"gram", n:"Грамматические тренажёры с автопроверкой", d:"Ученик прорешивает сам, вы видите результат", have:0},
+    {id:"texts", n:"Банк текстов нужного уровня", d:"Подобрать текст по теме и уровню, не переписывая вручную", have:0},
+    {id:"errors", n:"Копилка ошибок ученика", d:"Кабинет запоминает, где ученик спотыкается, и предлагает вернуться к теме", have:0},
+    {id:"phon", n:"Фонетика и произношение", d:"Отдельная линия работы: звуки, ударение, интонация", have:0},
+  ]},
+  {t:"text", id:"umk_which", q:"По каким УМК вы работаете?", ph:"Например: Spotlight 5–9, Solutions Pre-Intermediate, свои материалы"},
+  {t:"area", id:"content_own", q:"Что ещё нужно в учебной части?", ph:"Ваш вариант", own:1},
+]},
+
+{ id:"hw", title:"Домашние задания", intro:"Пока в кабинете домашнее задание — это просто поле в карточке занятия. Что из этого стоит достроить?", items:[
+  {t:"feat", id:"f_hw", q:"Оцените каждый пункт", items:[
+    {id:"give", n:"Задание из карточки занятия", d:"Записали после урока — попало в историю ученика", have:1},
+    {id:"link", n:"Ученик видит задание по ссылке", d:"Без регистрации и паролей", have:0},
+    {id:"auto", n:"Автопроверка тестовых заданий", d:"Выбор ответа, вставить слово, поставить в нужную форму", have:0},
+    {id:"hwrem", n:"Напоминание ученику о задании", d:"Накануне занятия", have:0},
+    {id:"hist", n:"История сданных работ", d:"Видно, что сдано, что нет, что проверено", have:0},
+    {id:"voice", n:"Проверка голосом", d:"Записали короткий комментарий вместо того, чтобы печатать", have:0},
+  ]},
+  {t:"area", id:"hw_own", q:"Как вы хотели бы выдавать и проверять домашнее задание?", ph:"Ваш вариант", own:1},
+]},
+
+{ id:"report", title:"Отчёты и родители", intro:"Отчёт родителям уже собирается в готовый файл Word за выбранный месяц.", items:[
+  {t:"feat", id:"f_rep", q:"Оцените каждый пункт", items:[
+    {id:"docx", n:"Отчёт родителям в Word за месяц", d:"Занятий, посещено, пропущено, часов, тем; таблица занятий с темами и заданиями", have:1},
+    {id:"learned", n:"Блоки «что освоили» и «что впереди»", d:"Заполняются из маршрута ученика сами", have:1},
+    {id:"comment", n:"Комментарий репетитора", d:"Ваш текст в отчёте; хранится по ученику и месяцу", have:1},
+    {id:"send", n:"Отправка отчёта прямо в мессенджер", d:"Не сохраняя и не пересылая файл вручную", have:0},
+    {id:"page", n:"Личная страница ученика", d:"Родитель открывает ссылку и видит прогресс и оплаты в любой момент", have:0},
+  ]},
+  {t:"area", id:"rep_own", q:"Что должно быть в отчёте родителям?", ph:"Ваш вариант", own:1},
+]},
+
+{ id:"online", title:"Урок онлайн", intro:"Видео и доска уже встроены: у каждого ученика своя постоянная комната, вход из карточки занятия.", items:[
+  {t:"feat", id:"f_on", q:"Оцените каждый пункт", items:[
+    {id:"room", n:"Постоянная комната у каждого ученика", d:"Ссылка не меняется; вход в один клик из занятия", have:1},
+    {id:"board", n:"Доска в том же окне, что и видео", d:"Не нужно переключаться между вкладками", have:1},
+    {id:"own", n:"Своя ссылка Zoom или Meet вместо встроенной", d:"Если привыкли к своему сервису", have:1},
+    {id:"rec", n:"Запись урока", d:"Чтобы ученик мог пересмотреть", have:0},
+    {id:"share", n:"Показ учебника ученику прямо на доске", d:"Страница из PDF выводится на доску, можно писать поверх", have:0},
+  ]},
+  {t:"area", id:"on_own", q:"Чего не хватает для урока онлайн?", ph:"Ваш вариант", own:1},
+]},
+
+{ id:"ai", title:"Помощник ИИ", intro:"Сейчас это бесплатно и без подписок: кабинет собирает готовый запрос, вы вставляете его в любой чат с ИИ и получаете ответ. Имена ученика можно убрать одной галочкой.", items:[
+  {t:"multi", id:"ai_yes", q:"Что вы доверили бы ИИ?", opts:["План урока по теме","Подбор заданий","Текст нужного уровня по теме","Диалоги для speaking","Проверку эссе по критериям","Разбор типичных ошибок ученика","Подбор слов по теме","Письмо родителям","Адаптацию текста под уровень","Ничего"]},
+  {t:"area", id:"ai_no", q:"А что не доверили бы ни при каких условиях?", ph:"Ваш вариант"},
+  {t:"single", id:"ai_pay", q:"Встроенный ИИ — чтобы не копировать запрос в чат вручную — стоил бы небольших денег. Как вам такое?", opts:["Хватит бесплатного варианта с копированием","Готова платить до 300 ₽ в месяц","До 700 ₽ в месяц","До 1500 ₽ в месяц","Готова платить, если реально экономит время — сумма не главное"]},
+]},
+
+{ id:"top", title:"Что важнее всего", intro:"Последний содержательный раздел. Он определит, что мы будем делать первым.", items:[
+  {t:"multi", id:"first", q:"Что сделать в первую очередь? Выберите не больше трёх.", max:3, opts:["Расписание и переносы","Оплаты и долги","Личный словарь ученика","Домашние задания с автопроверкой","Аудио и материалы под рукой","Проверка письма и эссе","Отчёты родителям","Помощник ИИ","Урок онлайн: видео и доска","Программа по уровням A1–C1"]},
+  {t:"area", id:"switch", q:"Что должно быть в кабинете, чтобы вы перешли на него с того, чем пользуетесь сейчас?", ph:"Без чего переход не имеет смысла"},
+  {t:"single", id:"pay", q:"Сколько такой кабинет должен стоить в месяц, чтобы вы им пользовались?", opts:["Только бесплатно","До 300 ₽","300–700 ₽","700–1500 ₽","Больше 1500 ₽, если заменяет всё остальное"]},
+  {t:"single", id:"where", q:"Где должны храниться ваши данные?", opts:["Только на моём компьютере, без интернета","В облаке, чтобы открывать с телефона и с любого компьютера","Не принципиально"]},
+  {t:"area", id:"idea", q:"Ваше предложение: функция, которой нет нигде, но вы пользовались бы ей каждый день", ph:"Самое ценное поле анкеты — пишите свободно, любой длины", own:1},
+  {t:"area", id:"bad", q:"Если пробовали другие сервисы для репетиторов — что оттолкнуло?", ph:"Ваш вариант"},
+]},
+
+{ id:"contact", title:"Контакты", intro:"Полностью по желанию. Анкету можно отправить и без них.", items:[
+  {t:"text", id:"name", q:"Как к вам обращаться?", ph:"Имя"},
+  {t:"text", id:"city", q:"Город", ph:"Город"},
+  {t:"text", id:"link", q:"Как с вами связаться?", ph:"Телеграм, почта или телефон"},
+  {t:"single", id:"test", q:"Готовы попробовать кабинет бесплатно, когда будет готова английская версия?", opts:["Да","Нет","Напишите — решу тогда"]},
+  {t:"single", id:"call", q:"Готовы на разговор минут на двадцать?", opts:["Да","Нет"]},
+]},
+];
+
+/* ================= состояние ================= */
+const KEY = "anketa-eng-v1";
+let A = {};
+try{ A = JSON.parse(localStorage.getItem(KEY) || "{}") }catch(e){ A = {} }
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const el = id => document.getElementById(id);
+
+/* ================= отрисовка ================= */
+function chip(name, val, label, type, cls){
+  const id = name + "__" + val.replace(/[^a-zA-Zа-яА-Я0-9]/g,"_");
+  const cur = A[name];
+  const on = type === "checkbox" ? Array.isArray(cur) && cur.includes(val) : cur === val;
+  return `<label class="chip ${cls||""}"><input type="${type}" name="${esc(name)}" value="${esc(val)}" id="${esc(id)}"${on?" checked":""}><span>${esc(label)}</span></label>`;
+}
+
+function renderItem(it){
+  let h = "";
+  if(it.t === "feat"){
+    h += `<div class="q"><div class="q-t">${esc(it.q)}</div>`;
+    h += `<div class="feat">`;
+    for(const f of it.items){
+      const key = it.id + "." + f.id;
+      h += `<div class="row"><div class="row-l"><div class="row-n">${esc(f.n)}${f.have?`<span class="tag">уже есть</span>`:`<span class="tag new">в планах</span>`}</div><div class="row-d">${esc(f.d)}</div></div>`;
+      h += `<div class="seg">` + SCALE.map(([v,l]) => chip(key, v, l, "radio", "v-"+v)).join("") + `</div></div>`;
+    }
+    h += `</div></div>`;
+    return h;
+  }
+  h += `<div class="q${it.own?" own":""}"><div class="q-t">${esc(it.q)}</div>`;
+  if(it.h) h += `<div class="q-h">${it.h}</div>`;
+  if(it.t === "single"){
+    h += `<div class="chips">` + it.opts.map(o => chip(it.id, o, o, "radio")).join("") + `</div>`;
+  } else if(it.t === "multi"){
+    if(it.max) h += `<div class="q-h" id="cnt_${it.id}"></div>`;
+    h += `<div class="chips" data-max="${it.max||0}" data-name="${esc(it.id)}">` + it.opts.map(o => chip(it.id, o, o, "checkbox")).join("") + `</div>`;
+    if(it.other) h += `<div class="own"><input type="text" name="${esc(it.id)}_other" placeholder="${esc(it.other)}" value="${esc(A[it.id+"_other"]||"")}"></div>`;
+  } else if(it.t === "text"){
+    h += `<input type="text" name="${esc(it.id)}" placeholder="${esc(it.ph||"")}" value="${esc(A[it.id]||"")}">`;
+  } else if(it.t === "area"){
+    h += `<textarea name="${esc(it.id)}" placeholder="${esc(it.ph||"")}">${esc(A[it.id]||"")}</textarea>`;
+  }
+  h += `</div>`;
+  return h;
+}
+
+function render(){
+  let h = "";
+  SURVEY.forEach((s, i) => {
+    h += `<section class="sec" id="sec_${s.id}"><div class="sec-head"><div class="sec-num">${String(i+1).padStart(2,"0")}</div><h2>${esc(s.title)}</h2></div>`;
+    if(s.intro) h += `<p class="sec-intro">${esc(s.intro)}</p>`;
+    h += s.items.map(renderItem).join("");
+    h += `</section>`;
+  });
+  el("form").innerHTML = h;
+  SURVEY.forEach(s => s.items.forEach(it => { if(it.t === "multi" && it.max) updCount(it) }));
+  progress();
+}
+
+function updCount(it){
+  const box = el("cnt_" + it.id);
+  if(!box) return;
+  const n = (A[it.id] || []).length;
+  box.textContent = `Выбрано ${n} из ${it.max}` + (n >= it.max ? " — чтобы поменять, снимите один" : "");
+}
+
+/* ================= учёт ответов ================= */
+document.addEventListener("change", e => {
+  const t = e.target;
+  if(!t.name) return;
+  if(t.type === "radio"){ A[t.name] = t.value }
+  else if(t.type === "checkbox"){
+    const wrap = t.closest(".chips");
+    const max = wrap ? +wrap.dataset.max : 0;
+    let arr = Array.isArray(A[t.name]) ? A[t.name].slice() : [];
+    if(t.checked){
+      if(max && arr.length >= max){ t.checked = false; toast(`Можно выбрать не больше ${max}`); return }
+      arr.push(t.value);
+    } else arr = arr.filter(v => v !== t.value);
+    A[t.name] = arr;
+    const it = findItem(t.name);
+    if(it && it.max) updCount(it);
+  }
+  save();
+});
+document.addEventListener("input", e => {
+  const t = e.target;
+  if(t.name && (t.tagName === "TEXTAREA" || t.type === "text")){ A[t.name] = t.value; save() }
+});
+
+function findItem(id){
+  for(const s of SURVEY) for(const it of s.items) if(it.id === id) return it;
+  return null;
+}
+
+let saveT;
+function save(){
+  clearTimeout(saveT);
+  saveT = setTimeout(() => {
+    try{ localStorage.setItem(KEY, JSON.stringify(A)) }catch(e){}
+    progress();
+  }, 200);
+}
+
+function progress(){
+  let total = 0, done = 0;
+  for(const s of SURVEY) for(const it of s.items){
+    if(it.t === "feat"){
+      total += it.items.length;
+      for(const f of it.items) if(A[it.id + "." + f.id]) done++;
+    } else {
+      total++;
+      const v = A[it.id];
+      if(Array.isArray(v) ? v.length : (v || "").toString().trim()) done++;
+    }
+  }
+  const p = total ? Math.round(done / total * 100) : 0;
+  el("fill").style.width = p + "%";
+  el("pct").textContent = p + "%";
+  return p;
+}
+
+/* ================= сборка ответа ================= */
+function labelOf(v){ return ({must:"Очень нужно", nice:"Полезно", no:"Не нужно"})[v] || v }
+
+function asText(){
+  const L = [];
+  L.push("АНКЕТА РЕПЕТИТОРА АНГЛИЙСКОГО");
+  L.push("Заполнено: " + new Date().toLocaleString("ru-RU"));
+  L.push("");
+  SURVEY.forEach((s, i) => {
+    L.push("— " + (i+1) + ". " + s.title.toUpperCase() + " —");
+    s.items.forEach(it => {
+      if(it.t === "feat"){
+        it.items.forEach(f => {
+          const v = A[it.id + "." + f.id];
+          if(v) L.push("  " + f.n + ": " + labelOf(v));
+        });
+      } else {
+        let v = A[it.id];
+        if(Array.isArray(v)) v = v.join("; ");
+        v = (v || "").toString().trim();
+        const o = (A[it.id + "_other"] || "").trim();
+        if(v || o) L.push("  " + it.q + "\n    " + v + (o ? " / " + o : ""));
+      }
+    });
+    L.push("");
+  });
+  return L.join("\n");
+}
+
+/* Файл анкеты: и настройки кабинета, и список работ, и сырые ответы */
+function buildDoc(){
+  const нстр = { разделы:{}, функции:{} };
+  const задачи = [];
+  const пожелания = {};
+
+  SURVEY.forEach(s => {
+    let нужен = false, есть_функции = false;
+    s.items.forEach(it => {
+      if(it.t === "feat") есть_функции = true;
+      if(it.t === "feat"){
+        it.items.forEach(f => {
+          const v = A[it.id + "." + f.id];
+          if(!v) return;
+          const код = s.id + "." + f.id;
+          нстр.функции[код] = { название:f.n, раздел:s.title, уже_есть:!!f.have, оценка:labelOf(v) };
+          if(v !== "no") нужен = true;
+          if(!f.have && v !== "no") задачи.push({
+            код, раздел:s.title, задача:f.n, пояснение:f.d,
+            приоритет: v === "must" ? 1 : 2, важность: labelOf(v)
+          });
+        });
+      } else if(it.own){
+        const t = (A[it.id] || "").trim();
+        if(t){
+          пожелания[s.title] = t;
+          задачи.push({ код:s.id + ".своими_словами", раздел:s.title, задача:t, пояснение:it.q, приоритет:1, важность:"Пожелание репетитора" });
+        }
+      }
+    });
+    if(есть_функции) нстр.разделы[s.title] = нужен;
+  });
+  задачи.sort((a, b) => a.приоритет - b.приоритет);
+
+  const g = k => A[k] || "";
+  return {
+    формат: "анкета-репетитора-английского",
+    версия: 1,
+    заполнена: new Date().toISOString(),
+    заполнено_процентов: progress(),
+    репетитор: {
+      имя: g("name"), город: g("city"), связь: g("link"),
+      формат_работы: g("format"), учеников: g("count"), группы: g("groups"),
+      кого_учит: A.who || [], готовит_к: A.exams || [],
+      умк: g("umk_which"), ведёт_учёт_сейчас: A.tools || [],
+      готова_тестировать: g("test"), готова_на_созвон: g("call")
+    },
+    настройки_кабинета: нстр,
+    задачи,
+    пожелания,
+    приоритеты: A.first || [],
+    оплата: { готова_платить: g("pay"), за_ии: g("ai_pay"), хранение_данных: g("where") },
+    ответы: A,
+    текст: asText()
+  };
+}
+
+const TRANSLIT = {а:"a",б:"b",в:"v",г:"g",д:"d",е:"e",ё:"e",ж:"zh",з:"z",и:"i",й:"y",к:"k",л:"l",м:"m",н:"n",о:"o",п:"p",р:"r",с:"s",т:"t",у:"u",ф:"f",х:"h",ц:"c",ч:"ch",ш:"sh",щ:"sch",ъ:"",ы:"y",ь:"",э:"e",ю:"yu",я:"ya"};
+function lat(s){
+  return s.toLowerCase().split("").map(c => TRANSLIT[c] !== undefined ? TRANSLIT[c] : c)
+    .join("").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+function fileName(){
+  const n = lat((A.name || "").trim()).slice(0, 24);
+  const d = new Date();
+  const p = x => String(x).padStart(2, "0");
+  return "anketa-" + (n || "bez-imeni") + "-" + d.getFullYear() + "-" + p(d.getMonth()+1) + "-" + p(d.getDate()) + ".json";
+}
+
+/* ================= кнопки ================= */
+function toast(msg){
+  const t = el("toast");
+  t.textContent = msg; t.classList.add("on");
+  clearTimeout(t._x); t._x = setTimeout(() => t.classList.remove("on"), 2600);
+}
+
+async function saveFile(filename, data, type){
+  try{
+    const d = window.claude && await window.claude.use("downloads");
+    if(d){ await d.save({filename, data}); return true }
+  }catch(e){}
+  try{
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([data], {type: type || "text/plain"}));
+    a.download = filename; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    return true;
+  }catch(e){ return false }
+}
+
+async function download(){
+  const btn = el("download");
+  const p = progress();
+  if(p < 10 && !download._ok){
+    download._ok = true;
+    btn.textContent = "Скачать как есть";
+    toast("Анкета почти пустая — нажмите ещё раз, если так и задумано");
+    setTimeout(() => { download._ok = false; btn.textContent = "Скачать анкету" }, 6000);
+    return;
+  }
+  download._ok = false;
+  btn.disabled = true;
+  const ok = await saveFile(fileName(), JSON.stringify(buildDoc(), null, 1), "application/json");
+  btn.disabled = false; btn.textContent = "Скачать анкету";
+  el("done").classList.add("on");
+  el("dump").value = asText();
+  if(ok){
+    el("done-text").textContent = "Файл называется " + fileName() + " — ищите его в загрузках. Если что-то захотите поправить, меняйте ответы выше и скачивайте заново.";
+    el("fallback").classList.remove("on");
+    toast("Файл сохранён");
+  } else {
+    el("done-text").textContent = "Скачать не получилось — но ответы целы.";
+    el("fallback").classList.add("on");
+  }
+  el("done").scrollIntoView({behavior:"smooth", block:"center"});
+}
+
+el("download").onclick = download;
+el("clear").onclick = e => {
+  const b = e.currentTarget;
+  if(!b._armed){
+    b._armed = true; b.textContent = "Точно очистить?";
+    setTimeout(() => { b._armed = false; b.textContent = "Очистить анкету" }, 5000);
+    return;
+  }
+  b._armed = false; b.textContent = "Очистить анкету";
+  A = {}; try{ localStorage.removeItem(KEY) }catch(e2){}
+  render(); window.scrollTo({top:0, behavior:"smooth"});
+  toast("Анкета очищена");
+};
+el("copy").onclick = async () => {
+  const txt = asText();
+  el("done").classList.add("on");
+  el("fallback").classList.add("on");
+  el("dump").value = txt;
+  try{ await navigator.clipboard.writeText(txt); toast("Ответы скопированы") }
+  catch(e){ el("dump").select(); document.execCommand("copy"); toast("Ответы скопированы") }
+};
+
+/* ================= старт ================= */
+render();
+</script>
+</body>
+</html>

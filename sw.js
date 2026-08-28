@@ -2,12 +2,17 @@
    посреди занятия. Поэтому страница и значки хранятся в браузере.
    Саму страницу берём сначала из сети: так обновления видны сразу,
    а копия из памяти выручает только когда сети нет. */
-const CACHE = 'rech-2026-08';
-const CORE = ['./', './index.html', './anketa.html', './icon192.png', './icon512.png', './iconmaskable.png', './manifest.webmanifest'];
+const CACHE = 'rech-2026-08b';
+const CORE = ['./', './index.html', './anketa.html', './znakomstvo.html', './anketa-polnaya.html', './icon192.png', './icon512.png', './iconmaskable.png', './manifest.webmanifest'];
 
+/* Кладём файлы по одному: если какого-то на сайте нет, остальные всё равно
+   сохранятся — иначе одна пропажа обнуляла бы всю офлайн-копию. */
 self.addEventListener('install', e => {
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).catch(() => {}));
+  e.waitUntil((async () => {
+    const c = await caches.open(CACHE);
+    await Promise.all(CORE.map(u => c.add(u).catch(() => {})));
+  })());
 });
 
 self.addEventListener('activate', e => {

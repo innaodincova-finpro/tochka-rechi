@@ -1528,6 +1528,9 @@ const SECTIONS = [
   ['anketa',   'Анкета'],
   ['help',     'Помощь']
 ];
+/* Служебные разделы: в левом меню их нет — репетитору они не нужны каждый день.
+   Открываются из «Помощи». Раздел «Анкета» нужен на этапе настройки кабинета. */
+const MENU_HIDDEN = ['anketa'];
 let cur = 'today';
 let ui = { schedMode: 'week', weekOffset: 0, bankClass: '5', routeKey: null, personId: null, filters: {cls:'', fmt:'', type:''}, moneyMonth: null, reportId: null, topicId: null, taskFilter: 'все', speakLevel: 'B1', speakId: null, speakSecs: [], errAll: false, bankQuery: '', openSecs: [], routeClass: null, schedDate: null, histAll: false, moneyStudent: null };
 let searchT;
@@ -1566,12 +1569,16 @@ function renderNav() {
   const nav = $('#nav'); nav.textContent = '';
   for (const [id, label] of SECTIONS) {
     if ((S.hidden || []).includes(id)) continue;
+    if (MENU_HIDDEN.includes(id)) continue;
     nav.append(el('button', {
       'aria-current': cur === id ? 'page' : null,
       onclick: () => go(id)
     }, el('span', {class:'dot'}), label));
   }
-  $('#brandSub').textContent = 'репетитор ' + S.tutor;
+  /* Пока репетитор не назвал себя, вместо «репетитор Репетитор» показываем нейтральное. */
+  $('#brandSub').textContent = (S.tutor && S.tutor !== 'Репетитор')
+    ? 'репетитор ' + S.tutor
+    : 'кабинет репетитора английского';
   const bb = $('#backBtn'), ub = $('#undoBtn');
   if (bb) {
     bb.disabled = !navHist.length && cur === 'today' && !ui.personId;
@@ -3213,7 +3220,7 @@ function viewHelp() {
           fileIn,
           el('button', {class:'btn btn-sm', onclick: loadProgrammeDialog}, 'Восстановить программу'),
           el('button', {class:'btn btn-sm', onclick:() => window.open('znakomstvo.html', '_blank')}, 'Как начать'),
-          el('button', {class:'btn btn-sm', onclick:() => go('anketa')}, 'Анкета репетитора'),
+          el('button', {class:'btn btn-sm', onclick:() => go('anketa')}, 'Настройка по анкете'),
           el('button', {class:'btn btn-sm', onclick:() => {
             const load = () => { S = demoSeed(); persist(false); toast('Загружен пример для знакомства'); };
             if (S.students.length || S.lessons.length)
@@ -3379,7 +3386,7 @@ function viewAnketa() {
     el('div', {class:'lab', style:'font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:600', text:'Разделы кабинета'}),
     el('div', {class:'meta', style:'font-size:12.5px; margin-bottom:4px'},
       'Снятая галочка убирает раздел из левого меню. Данные при этом остаются.'),
-    ...SECTIONS.map(строкаРаздела));
+    ...SECTIONS.filter(([id]) => !MENU_HIDDEN.includes(id)).map(строкаРаздела));
 
   /* ── список работ ── */
   const фильтр = ui.taskFilter || 'все';

@@ -2,7 +2,7 @@
    посреди занятия. Поэтому страница и значки хранятся в браузере.
    Саму страницу берём сначала из сети: так обновления видны сразу,
    а копия из памяти выручает только когда сети нет. */
-const CACHE = 'rech-2026-08b';
+const CACHE = 'rech-2026-08c';
 const CORE = ['./', './index.html', './anketa.html', './znakomstvo.html', './anketa-polnaya.html', './icon192.png', './icon512.png', './iconmaskable.png', './manifest.webmanifest'];
 
 /* Кладём файлы по одному: если какого-то на сайте нет, остальные всё равно
